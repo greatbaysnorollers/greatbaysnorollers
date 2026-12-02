@@ -78,11 +78,50 @@ window.CLUB_EVENTS = [
 
 window.CLUB_POSTS = [
     {
+        id: 'bridgeFinishedNov28',
+        date: '2026-11-28',
+        club: 'Both',
+        title: 'The Lee Bridge Is Finished',
+        text: `
+            <p>The new Lee bridge near Tuttle Road is finished. On Saturday, November 28, a handful of
+               members from the Great Bay Sno-Rollers and the Lee Sno-Travelers put on the ramps and
+               cross bracing, the last pieces of the job.</p>
+            <p>A quick look back: the old bridge came out on October 17, and the new deck went on
+               November 21.</p>
+            <p><strong>Thank you to Glenn</strong> for leading the project, and to
+               everyone who volunteered their time and effort along the way.</p>
+            <p>The trails aren&rsquo;t open yet. Check the <a href="trails.html">trail map</a> for current
+               status before you ride.</p>
+            <p>The project is funded by the NH Summer Grant-in-Aid program.
+               <a href="club-updates.html#bridgeOct17">See how it started</a> and
+               <a href="club-updates.html#bridgeDeckedNov21">how decking day went</a>.</p>
+            <p>Want to hear about the next work day? <a href="get-involved.html">Sign up for club emails</a>
+               or <a href="events.html#subscribe">subscribe to the club calendar</a>.</p>
+            <p><strong>Ride safe,</strong><br>Great Bay Sno-Rollers &amp; Lee Sno-Travelers</p>`,
+        homeText: `
+            <p>A handful of members from both clubs put the ramps and cross bracing on the new Lee bridge
+               near Tuttle Road on Saturday, November 28, and it&rsquo;s finished. Thank you to Glenn for
+               leading the project, and to everyone who volunteered.
+               <a href="club-updates.html#bridgeFinishedNov28">Full update and photos &rarr;</a></p>`,
+        photoFolder: '2026_Nov28-Lee-Bridge-Finished',
+        photos: [
+            ['finished-bridge-from-the-trail.jpg', 'The finished Lee bridge seen from the trail, with a ramp, side curbs and reflectors at the end'],
+            ['setting-the-ramp-timbers.jpg', 'Members setting the ramp timbers at the end of the bridge while a golden retriever in an orange vest watches'],
+            ['cutting-a-ramp-timber.jpg', 'A member cutting a ramp timber with a chainsaw'],
+            ['bracing-under-the-bridge.jpg', 'Two members working on bracing between the steel beams under the bridge'],
+            ['carrying-a-timber-past-the-bridge.jpg', 'A member carrying a timber on one shoulder past the new bridge'],
+            ['carrying-a-timber-at-the-ramp.jpg', 'A member lifting a timber near the end of the bridge']
+        ],
+        homePhotos: ['finished-bridge-from-the-trail.jpg', 'setting-the-ramp-timbers.jpg', 'bracing-under-the-bridge.jpg']
+    },
+    {
         id: 'workdayNov28',
         date: '2026-11-24',
         club: 'Both',
         title: 'Final Lee Bridge Work Day &mdash; Saturday, November 28',
         text: `
+            <p><strong>Update:</strong> the bridge is finished.
+               <a href="club-updates.html#bridgeFinishedNov28">See the photos</a>.</p>
             <p>One more Saturday and the new Lee bridge near Tuttle Road is done. On
                <strong>Saturday, November 28</strong> we&rsquo;re adding the ramps at each end and welding
                some cross bracing. Members of both clubs and anyone who wants to help are welcome.</p>
