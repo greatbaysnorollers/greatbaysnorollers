@@ -49,9 +49,9 @@ window.CLUB_EVENTS = [
         text: `Trail-naming night: we&rsquo;ll go through everyone&rsquo;s suggestions on a big screen with the
                interactive map and settle on names.
                <a href="https://docs.google.com/spreadsheets/d/1SGmMfgPYqCgOK_gtZ_HX9HYHLcbq4DgdCuo7uyFnkHg/edit?usp=sharing" target="_blank" rel="noopener">Add your trail name ideas</a>
-               before the meeting. Also on the list: the Lee bridge, getting trails and groomers
-               ready for the season, and ideas for the Newmarket 300 parade float. Everyone is welcome; bring a
-               camp chair. The full agenda will be posted here closer to the date.`,
+               before the meeting. Also on the list: trail work and signs, getting the groomers
+               ready for the season, and who&rsquo;s writing our club news for Sno-Traveler magazine (due
+               December 18). Everyone is welcome; bring a camp chair.`,
         link: ['https://www.facebook.com/events/957589860556155/', 'RSVP on Facebook']
     },
     {
