@@ -5,7 +5,8 @@
 //   <div class="updates-grid" data-updates="all"></div>        every post
 //   <div class="updates-grid" data-updates="3"></div>          newest 3 (homepage)
 //   <div class="upcoming" data-upcoming></div>                 Coming Up cards
-// Each card carries data-club="GBSR|LST|Both" for a club filter later.
+// Each card carries data-club with the club abbreviations it is for, e.g. "GBSR",
+// "GBSR LST" or "All", for a club filter later.
 (function () {
     var POSTS = window.CLUB_POSTS || [];
     var EVENTS = window.CLUB_EVENTS || [];
@@ -16,8 +17,16 @@
     function day(s) { var p = s.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); }
     function longDate(s) { var d = day(s); return MONTHS[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear(); }
     function attr(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
-    function clubName(c) { return c === 'GBSR' || c === 'LST' ? c : 'GBSR &amp; LST'; }
-    function clubTag(c) { return c === 'GBSR' || c === 'LST' ? c : 'Both'; }
+    // club: 'GBSR', a list such as ['GBSR', 'LST'], or 'All' (every member club in
+    // clubs-data.js). 'Both' is the older spelling of 'All' and still works.
+    function isAll(c) { return !c || c === 'All' || c === 'Both'; }
+    function memberAbbrs() {
+        var m = (window.CLUBS || []).filter(function (x) { return x.member; }).map(function (x) { return x.abbr; });
+        return m.length ? m : ['GBSR', 'LST'];
+    }
+    function clubList(c) { return isAll(c) ? memberAbbrs() : [].concat(c); }
+    function clubName(c) { return clubList(c).join(' &amp; '); }
+    function clubTag(c) { return isAll(c) ? 'All' : clubList(c).join(' '); }
     function isExternal(href) { return /^https?:/.test(href); }
 
     // Newest first; posts on the same date keep their order in the file.

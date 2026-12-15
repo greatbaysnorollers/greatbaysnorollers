@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join the Club - Great Bay Sno-Rollers | $25 Membership, $30 Sled Discount</title>
-    <meta name="description" content="Join Great Bay Sno-Rollers from $25 a year and get $30 off the NH registration of every sled you own. Membership, NHSA vouchers, and how to sign up in Rockingham County, NH.">
-    <meta name="keywords" content="join snowmobile club NH, NHSA voucher, snowmobile registration discount, Great Bay Sno-Rollers membership">
+    <title>Join a Club - Great Bay Sno-Rollers &amp; Lee Sno-Travelers | $30 Sled Registration Discount</title>
+    <meta name="description" content="Join Great Bay Sno-Rollers (Newmarket) or Lee Sno-Travelers (Lee) and get $30 off the NH registration of every sled you own. Dues, NHSA vouchers, and how to sign up.">
+    <meta name="keywords" content="join snowmobile club NH, NHSA voucher, snowmobile registration discount, Great Bay Sno-Rollers membership, Lee Sno-Travelers membership">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Join the Club - Great Bay Sno-Rollers">
-    <meta property="og:description" content="Join Great Bay Sno-Rollers from $25 a year and get $30 off the NH registration of every sled you own. Membership, NHSA vouchers, and how to sign up in Rockingham County, NH.">
+    <meta property="og:title" content="Join a Club - Great Bay Sno-Rollers &amp; Lee Sno-Travelers">
+    <meta property="og:description" content="Join Great Bay Sno-Rollers (Newmarket) or Lee Sno-Travelers (Lee) and get $30 off the NH registration of every sled you own. Dues, NHSA vouchers, and how to sign up.">
     <meta property="og:image" content="https://greatbaysnorollers.com/3-MEDIA/1-Photos/Gallery/483100253_645066678070906_3838840164000899336_n.jpg">
 
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -510,11 +510,14 @@
     <!-- Header Navigation -->
     <header>
         <nav>
-            <a href="index.html" class="logo" aria-label="Great Bay Sno-Rollers - back to home">
-                <img src="3-MEDIA/1-Photos/Logos/GreatBaySnoRoller-LOGO.png" alt="Great Bay Sno-Rollers Logo" class="logo-image">
+            <a href="index.html" class="logo" aria-label="Great Bay Sno-Rollers and Lee Sno-Travelers - back to home">
+                <span class="logo-marks">
+                    <img src="3-MEDIA/1-Photos/Logos/GreatBaySnoRoller-LOGO.png" alt="Great Bay Sno-Rollers logo" class="logo-image">
+                    <img src="3-MEDIA/1-Photos/Logos/lst-logo-2026-draft-small.jpg" alt="Lee Sno-Travelers logo" class="logo-image logo-image-lst" width="240" height="237">
+                </span>
                 <div class="logo-text">
-                    <h1>GREAT BAY SNO-ROLLERS</h1>
-                    <p>Rockingham County, NH</p>
+                    <h1><span class="logo-club">GREAT BAY SNO-ROLLERS</span> <span class="logo-amp">&amp;</span><br><span class="logo-club">LEE SNO-TRAVELERS</span></h1>
+                    <p>Seacoast New Hampshire</p>
                 </div>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -543,7 +546,7 @@
                         <li><a class="donate" href="https://venmo.com/u/greatbaysnorollers" target="_blank" rel="noopener" onclick="closeMenu()">&#128179; Donate to the Club</a></li>
                     </ul>
                 </li>
-                <li><a href="membership.html" class="nav-join active" onclick="closeMenu()">Join the Club</a></li>
+                <li><a href="membership.html" class="nav-join active" onclick="closeMenu()">Join a Club</a></li>
             </ul>
             <div class="hamburger" id="hamburger" onclick="toggleMenu()">
                 <span></span>
@@ -555,8 +558,8 @@
 
     <!-- Page Header -->
     <div class="page-header">
-        <h2>JOIN THE CLUB</h2>
-        <p>$25 individual or $30 family &mdash; and the state gives you $30 back per sled</p>
+        <h2>JOIN A CLUB</h2>
+        <p>Great Bay Sno-Rollers or Lee Sno-Travelers &mdash; and the state gives you $30 back per sled</p>
     </div>
 
     <!-- Main Container -->
@@ -567,14 +570,28 @@
             <h2>MEMBERSHIP PAYS FOR ITSELF</h2>
 
             <p class="join-headline">
-                <strong>$25 individual, $30 family.</strong> New Hampshire takes
-                <strong>$30 off the registration of every sled you own</strong> when you show a
-                club voucher &mdash; so one sled roughly pays your membership back, and two or
-                more puts you clearly ahead. $10 of your dues goes to the state association; the
-                rest stays here and buys groomer fuel.
+                New Hampshire takes <strong>$30 off the registration of every sled you own</strong>
+                when you show a club voucher &mdash; so one sled roughly pays your membership back,
+                and two or more puts you clearly ahead. Part of your dues goes to the state
+                association; the rest stays with your club and buys groomer fuel.
             </p>
 
-            <!-- ===== DUES: update these figures if the club changes its rates ===== -->
+            <p class="join-headline" style="margin-top: 14px;">
+                <strong>Two clubs, one board, one website.</strong> Great Bay Sno-Rollers and Lee
+                Sno-Travelers are separate clubs: each keeps its own trails, landowner permissions
+                and dues. Join the club for your town, or both.
+            </p>
+
+            <!-- One card per club, drawn from clubs-data.js (logo, dues, join link) -->
+            <div data-join-clubs>
+                <p class="join-note"><a href="https://tinyurl.com/GreatBaySnoRollers" style="color: var(--accent-yellow);">Join Great Bay Sno-Rollers</a>
+                   &middot; <a href="https://slednh.tfaforms.net/5075627" style="color: var(--accent-yellow);">Join Lee Sno-Travelers</a></p>
+            </div>
+
+            <h3 style="font-family: 'Bebas Neue', sans-serif; letter-spacing: 2px; font-size: 1.6rem; color: var(--snow-white); margin-top: 40px;">Great Bay Sno-Rollers dues</h3>
+
+            <!-- ===== GBSR DUES: update these figures if the club changes its rates.
+                 Lee Sno-Travelers' dues go here too once confirmed (and in clubs-data.js). ===== -->
             <div class="tier-table">
                 <div class="tier-col">
                     <h3>Individual</h3>
@@ -606,15 +623,16 @@
 
 <h3 style="font-family: 'Bebas Neue', sans-serif; letter-spacing: 2px; font-size: 1.6rem; color: var(--snow-white); margin-top: 40px;">How to join &mdash; about 5 minutes</h3>
             <ol class="join-steps">
-                <li>Sign up online through the NH Snowmobile Association and pick
-                    <strong>Great Bay Sno-Rollers</strong> as your club.</li>
+                <li>Use the join button for your club above. It opens the NH Snowmobile
+                    Association's form; check that <strong>Great Bay Sno-Rollers</strong> or
+                    <strong>Lee Sno-Travelers</strong> is picked as your club.</li>
                 <li>Your <strong>NHSA membership voucher</strong> arrives by email immediately &mdash;
                     you can show it right from your phone.</li>
                 <li>Bring the voucher when you register your sled. <strong>You must show the
                     voucher</strong> to get the discount; knowing your member number is not enough.</li>
             </ol>
 
-            <a href="https://tinyurl.com/GreatBaySnoRollers" target="_blank" rel="noopener" class="join-button">Join Online Now</a>
+            <a href="#join" class="join-button">Choose your club &uarr;</a>
 
             <p class="join-note">
                 NH snowmobile registrations run <strong>May 1 through April 30</strong>, so joining
@@ -625,7 +643,7 @@
             <div class="join-benefits" style="margin-top: 45px;">
                 <div class="benefit-item">
                     <h4>🏔️ Trail Access</h4>
-                    <p>Ride our maintained trail network throughout Rockingham County</p>
+                    <p>Ride the trail network the clubs maintain around Newmarket, Lee and the Seacoast</p>
                 </div>
                 <div class="benefit-item">
                     <h4>🛠️ Groomed Trails</h4>
@@ -644,10 +662,14 @@
 
         <div class="panel" style="margin-top:35px;">
             <h3>&#10067; Common Questions</h3>
-            <p><strong>Do I have to live in Newmarket to join?</strong><br>
-               No. Anyone can join Great Bay Sno-Rollers, and plenty of our members ride all over
-               the state.</p>
-            <p><strong>Can I join more than one club?</strong><br>
+            <p><strong>Which club should I join?</strong><br>
+               Whichever trails you ride most, or the club for your town: Great Bay Sno-Rollers
+               looks after the trails around Newmarket, Lee Sno-Travelers the trails around Lee.
+               The two clubs share a board, meetings and this website, so you'll hear about
+               everything either way.</p>
+            <p><strong>Do I have to live in Newmarket or Lee to join?</strong><br>
+               No. Anyone can join either club, and plenty of our members ride all over the state.</p>
+            <p><strong>Can I join both clubs, or another one too?</strong><br>
                Yes, and a lot of riders do. You only need one voucher for the registration
                discount, but joining a second club supports their trails too.</p>
             <p><strong>What if I don't own a sled yet?</strong><br>
@@ -658,10 +680,11 @@
                Join now and it'll be waiting when you renew &mdash; NH registrations run May 1
                through April 30.</p>
             <p style="margin-bottom:0;"><strong>Where does my money actually go?</strong><br>
-               <strong>$10 goes to the NH Snowmobile Association</strong> on either membership
-               &mdash; they run the statewide trail program and issue your registration voucher.
-               The rest stays right here: <strong>$15 from an individual membership, $20 from a
-               family one</strong>, and it goes toward grooming fuel, equipment repair, signage,
+               Part of your dues goes to the NH Snowmobile Association &mdash; they run the
+               statewide trail program and issue your registration voucher. The rest stays with
+               the club you join (for Great Bay Sno-Rollers: <strong>$10 to NHSA, $15 of an
+               individual membership and $20 of a family one stay with the club</strong>), and it
+               goes toward grooming fuel, equipment repair, signage,
                and bridge materials. Nobody here takes a salary. See the
                <a href="equipment.html" style="color:var(--accent-orange);font-weight:600;">groomers and equipment</a>
                your dues keep running.</p>
@@ -676,13 +699,15 @@
             <a href="https://venmo.com/u/greatbaysnorollers" target="_blank" rel="noopener" class="footer-donate-btn">&#128179; Donate to the Club</a>
         </div>
         <p class="footer-fine">
-            &copy; 2026 Great Bay Sno-Rollers &middot; Newmarket, NH &middot;
+            &copy; 2026 Great Bay Sno-Rollers (Newmarket) &amp; Lee Sno-Travelers (Lee), NH &middot;
             <a href="mailto:greatbaysnorollers@gmail.com">greatbaysnorollers@gmail.com</a>
         </p>
     </footer>
 
     <!-- JavaScript -->
 
+    <script src="clubs-data.js"></script>
+    <script src="clubs.js"></script>
     <script src="site.js"></script>
 </body>
 </html>

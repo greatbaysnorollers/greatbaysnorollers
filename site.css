@@ -361,6 +361,57 @@ footer {
 
 .footer-fine a { color: inherit; }
 
+/* ---------- the clubs: header logos and join buttons (clubs-data.js, clubs.js) ---------- */
+.logo-marks { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+.logo-image.logo-image-lst { height: 72px; border-radius: 6px; }
+.logo-text h1 .logo-amp { color: var(--snow-white); -webkit-text-fill-color: var(--snow-white); }
+
+.club-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; margin: 26px 0 10px; }
+.club-card {
+    flex: 1 1 250px; max-width: 340px; text-align: center;
+    background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.22);
+    border-top: 5px solid var(--club-colour, #FF4500);
+    border-radius: 16px; padding: 24px 22px 22px; color: var(--snow-white);
+}
+.club-card-logo { height: 110px; width: auto; max-width: 100%; border-radius: 8px; margin: 0 auto 12px; display: block; }
+.club-card-logo.is-wide { height: 96px; margin-top: 7px; margin-bottom: 19px; }
+.club-card-name { font-family: 'Bebas Neue', sans-serif; letter-spacing: 1.5px; font-size: 1.6rem; margin: 0; color: var(--snow-white); }
+.club-card-town { margin: 2px 0 10px; font-size: 0.95rem; opacity: 0.85; }
+.club-card-dues { margin: 0 0 16px; font-weight: 600; }
+.club-card .club-card-join { padding: 14px 30px; font-size: 1.15rem; }
+.club-card-note { margin: 12px 0 0; font-size: 0.88rem; opacity: 0.9; }
+
+.club-join-buttons { display: flex; flex-direction: column; gap: 10px; }
+.club-join-btn {
+    display: flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border-radius: 40px;
+    background: linear-gradient(135deg, var(--action-orange, #C2410C), var(--action-dark, #9A3412));
+    color: #fff; text-decoration: none; font-weight: 700; font-size: 1.02rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.club-join-btn:hover { filter: brightness(1.08); }
+.club-join-logo { height: 40px; width: 40px; object-fit: contain; border-radius: 50%; background: #fff; padding: 3px; flex: 0 0 auto; }
+
+.logo-club { white-space: nowrap; }
+
+/* Two logos and two names: keep the header to one row on phones.
+   "header .logo ..." outranks the older per-page header sizes. */
+@media (max-width: 768px) {
+    header nav { flex-wrap: nowrap; gap: 12px; }
+    header .logo { gap: 10px; min-width: 0; }
+    header .logo-marks { gap: 6px; }
+    header .logo .logo-image { height: 56px; }
+    header .logo .logo-image.logo-image-lst { height: 48px; }
+    header .logo .logo-text h1 { font-size: 1.3rem; letter-spacing: 1.5px; line-height: 1.15; }
+    header .logo .logo-text p { font-size: 0.75rem; }
+}
+@media (max-width: 480px) {
+    header .logo { gap: 8px; }
+    header .logo .logo-image { height: 40px; }
+    header .logo .logo-image.logo-image-lst { height: 36px; }
+    header .logo .logo-text h1 { font-size: 1rem; letter-spacing: 1px; }
+    header .logo .logo-text p { display: none; }
+}
+
 /* =====================================================================
    CONTRAST FIXES (WCAG AA)
 

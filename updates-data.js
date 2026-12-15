@@ -11,7 +11,8 @@
 //   id         Anchor for links, e.g. club-updates#workdayNov21. Optional, but
 //              never change one that emails or Facebook posts already link to.
 //   date       'YYYY-MM-DD'. Shown as "November 21, 2026" and used for order.
-//   club       'GBSR', 'LST' or 'Both'.
+//   club       'GBSR', 'LST', a list such as ['GBSR', 'LST'], or 'All' for every
+//              member club (the list in clubs-data.js). 'Both' still works as 'All'.
 //   title      Card heading.
 //   text       The post itself, in HTML between the backticks: <p>...</p> for
 //              paragraphs, <ul><li>...</li></ul> for lists. Don't type a
@@ -29,7 +30,7 @@
 // after its date (or after 'until' for a multi-day event), and the section
 // hides when nothing is left.
 //   date       'YYYY-MM-DD'. Drives the date badge and the hiding.
-//   club       'GBSR', 'LST' or 'Both'; shown after the title.
+//   club       Same choices as for posts; shown after the title.
 //   when       Day, time and place, as one line.
 //   text       Short description (HTML).
 //   post       Optional id of a post above: adds a "Read more" link to it.
@@ -43,7 +44,7 @@ window.CLUB_EVENTS = [
     {
         id: 'meetingDec7',
         date: '2026-12-07',
-        club: 'Both',
+        club: 'All',
         title: 'December Club Meeting',
         when: 'Monday, December 7 &middot; 6:00 PM &middot; Billy&rsquo;s shop, 31 Tuckers Way, Newmarket',
         text: `Trail-naming night: we&rsquo;ll go through everyone&rsquo;s suggestions on a big screen with the
@@ -56,7 +57,7 @@ window.CLUB_EVENTS = [
     },
     {
         date: '2026-11-28',
-        club: 'Both',
+        club: 'All',
         title: 'Final Lee Bridge Work Day',
         when: 'Saturday, November 28 &middot; 8:00 AM &middot; 51 Tuttle Road, Lee',
         text: `Ramps on each end and some welded cross bracing, and the new Lee bridge near Tuttle Road is done.
@@ -66,7 +67,7 @@ window.CLUB_EVENTS = [
     },
     {
         date: '2026-11-21',
-        club: 'Both',
+        club: 'All',
         title: 'Lee Bridge Decking Work Day',
         when: 'Saturday, November 21 &middot; 8:00 AM &middot; 51 Tuttle Road, Lee',
         text: `The new bridge over the Little River near Tuttle Road is ready for its wood decking.
@@ -80,7 +81,7 @@ window.CLUB_POSTS = [
     {
         id: 'bridgeFinishedNov28',
         date: '2026-11-28',
-        club: 'Both',
+        club: 'All',
         title: 'The Lee Bridge Is Finished',
         text: `
             <p>The new Lee bridge near Tuttle Road is finished. On Saturday, November 28, a handful of
@@ -117,7 +118,7 @@ window.CLUB_POSTS = [
     {
         id: 'workdayNov28',
         date: '2026-11-24',
-        club: 'Both',
+        club: 'All',
         title: 'Final Lee Bridge Work Day &mdash; Saturday, November 28',
         text: `
             <p><strong>Update:</strong> the bridge is finished.
@@ -137,7 +138,7 @@ window.CLUB_POSTS = [
     {
         id: 'bridgeDeckedNov21',
         date: '2026-11-21',
-        club: 'Both',
+        club: 'All',
         title: 'The Lee Bridge Is Decked',
         text: `
             <p>The new bridge over the Little River near Tuttle Road has its deck. On Saturday,
@@ -175,7 +176,7 @@ window.CLUB_POSTS = [
     {
         id: 'workdayNov21',
         date: '2026-11-21',
-        club: 'Both',
+        club: 'All',
         title: 'Lee Bridge Decking Work Day &mdash; Saturday, November 21',
         text: `
             <p><strong>Update:</strong> the deck is on.
@@ -195,7 +196,7 @@ window.CLUB_POSTS = [
     {
         id: 'arcNov2',
         date: '2026-11-02',
-        club: 'Both',
+        club: 'All',
         title: 'November Meeting &mdash; Monday, November 2',
         collapse: true,
         text: `
@@ -216,7 +217,7 @@ window.CLUB_POSTS = [
     {
         id: 'bridgeOct17',
         date: '2026-10-17',
-        club: 'Both',
+        club: 'All',
         title: 'Bridge Project &mdash; The Old Bridge Is Out',
         text: `
             <p><strong>This bridge replacement is funded by the State of New Hampshire's Summer
