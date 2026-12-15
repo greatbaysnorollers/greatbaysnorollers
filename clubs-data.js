@@ -28,8 +28,7 @@ window.CLUBS = [
         name: 'Great Bay Sno-Rollers',
         town: 'Newmarket',
         member: true,
-        logo: '3-MEDIA/1-Photos/Logos/GreatBaySnoRoller-LOGO.png',
-        logoWide: true,
+        logo: '3-MEDIA/1-Photos/Logos/gbsr-logo-black.png',
         colour: '#FF4500',
         joinUrl: 'https://tinyurl.com/GreatBaySnoRollers',
         dues: { individual: 25, family: 30, nhsa: 10 },
@@ -41,8 +40,8 @@ window.CLUBS = [
         name: 'Lee Sno-Travelers',
         town: 'Lee',
         member: true,
-        // Draft logo (Dec 2026), may still be revised: replace the file, keep the name.
-        logo: '3-MEDIA/1-Photos/Logos/lst-logo-2026-draft-small.jpg',
+        // Dec 2026 logo with the sled maker's name painted out. If Lee revises it: replace the file, keep the name.
+        logo: '3-MEDIA/1-Photos/Logos/lst-logo-2026.png',
         colour: '#2E7D32',
         // NHSA's general voucher form: the member picks Lee Sno-Travelers on it.
         // TODO: swap in LST's own link with the club preselected once LST or NHSA sends it.

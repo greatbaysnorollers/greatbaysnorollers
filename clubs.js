@@ -14,8 +14,7 @@
 
     function logo(c, cls) {
         if (!c.logo) return '';
-        return '<img src="' + esc(c.logo) + '" alt="' + esc(c.name) + ' logo" class="' + cls +
-               (c.logoWide ? ' is-wide' : '') + '" loading="lazy">';
+        return '<img src="' + esc(c.logo) + '" alt="' + esc(c.name) + ' logo" class="' + cls + '" loading="lazy">';
     }
 
     function duesLine(c) {
