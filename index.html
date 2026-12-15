@@ -1069,14 +1069,9 @@
             var names = {};
             (window.TRAIL_DATA || []).forEach(function (t) { names[t.id] = t.name; });
 
-            // "GREENWAY TRL" -> "Greenway Trail"; unnamed trails show their id (e.g. GB-05).
+            // Trail names are shown exactly as SledNH publishes them (e.g. "GREENWAY TRL").
             function trailName(id) {
-                var n = names[id];
-                if (!n) return id;
-                if (n === n.toUpperCase()) {
-                    n = n.toLowerCase().replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); });
-                }
-                return n.replace(/\bTrl\b/gi, 'Trail');
+                return names[id] || id;
             }
 
             function render() {

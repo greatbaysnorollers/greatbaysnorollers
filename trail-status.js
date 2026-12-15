@@ -7,8 +7,8 @@
    are only the fallback, used when Google can't be reached.
 
    1. NETWORK_STATUS sets the default for every trail.
-   2. TRAIL_STATUS overrides individual trails that differ. Use the id
-      shown in grey next to each trail name on the trails page (e.g. 'GB-01').
+   2. TRAIL_STATUS overrides individual trails that differ. Use the trail's
+      id from the Trail ID column of the sheet's Trail Names tab (e.g. 'gb-MILK_RUN').
 
    status:    'open' | 'closed' | 'caution'
    condition: 'Great' | 'Good' | 'Moderate' | 'Marginal' | '--'
@@ -24,7 +24,7 @@ var NETWORK_STATUS = {
 };
 
 var TRAIL_STATUS = {
-    // 'GB-01': { status: 'open', condition: 'Good', groomed: 'Jan 26, 2026', comment: 'Groomed overnight' },
+    // 'gb-MILK_RUN': { status: 'open', condition: 'Good', groomed: 'Jan 26, 2026', comment: 'Groomed overnight' },
     // 'gb-NEAL_MILL_EXTENSION': { status: 'caution', condition: 'Marginal', groomed: 'Jan 20, 2026', comment: 'Thin over the culvert' },
 };
 

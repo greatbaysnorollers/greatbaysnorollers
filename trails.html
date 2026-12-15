@@ -426,18 +426,6 @@
         .pill.closed  { background: #C62828; color: #fff; }
         .pill.caution { background: #F9A825; color: #2C3E50; }
 
-        .needs-name {
-            color: #8a94a0;
-            font-style: italic;
-        }
-
-        .trail-id {
-            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-            font-size: 0.85rem;
-            color: #6b7580;
-            margin-right: 8px;
-        }
-
         .totals {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -661,6 +649,7 @@
         t.paths.forEach(function (path) {
             L.polyline(path, { color: color, weight: 4, opacity: 0.85 })
                 .addTo(group)
+                .bindTooltip(t.name || t.id, { sticky: true, direction: 'top' })
                 .on('click', function () { select(t.id); });
         });
         group.addTo(map);
@@ -711,11 +700,7 @@
             var tr = document.createElement('tr');
             tr.dataset.id = t.id;
             tr.dataset.club = club;
-            // Only unnamed trails show their id — that's the handle the club uses
-            // to refer to them until they get real names.
-            var nameCell = t.name
-                ? t.name
-                : '<span class="trail-id">' + t.id + '</span><span class="needs-name">unnamed &mdash; needs a name</span>';
+            var nameCell = t.name || t.id;
             tr.innerHTML =
                 '<td>' + nameCell + '</td>' +
                 '<td class="club-cell"><i style="background:' + CLUBS[club].color + '"></i>' +
